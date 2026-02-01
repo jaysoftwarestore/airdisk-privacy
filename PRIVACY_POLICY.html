@@ -8,96 +8,247 @@
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-            color: #333;
+            line-height: 1.7;
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 0 30px;
+            color: #2c3e50;
+            background: #f8f9fa;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
 
         h1 {
-            color: #2c3e50;
-            margin-bottom: 10px;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+            font-size: 2.2em;
         }
 
         h2 {
             color: #34495e;
-            margin-top: 30px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
         }
 
         .last-updated {
             color: #7f8c8d;
-            font-size: 0.9em;
+            font-size: 0.95em;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .highlight-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .highlight-box strong {
+            color: #1976d2;
+        }
+
+        ul {
+            line-height: 1.9;
+        }
+
+        li {
+            margin-bottom: 8px;
         }
 
         a {
             color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .section-intro {
+            color: #555;
+            font-size: 1.05em;
+            margin-bottom: 15px;
+        }
+
+        hr {
+            margin: 40px 0;
+            border: none;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        footer {
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-top: 30px;
+        }
+
+        .privacy-badge {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-bottom: 20px;
         }
     </style>
 </head>
 
 <body>
-    <h1>AirDisk Privacy Policy</h1>
-    <p class="last-updated">Last Updated: February 2, 2024</p>
+    <div class="container">
+        <h1>AirDisk Privacy Policy</h1>
+        <p class="last-updated">Last Updated: February 2, 2026</p>
+        <span class="privacy-badge">✓ Privacy-First Application</span>
 
-    <h2>Overview</h2>
-    <p>AirDisk is a local network file sharing application that prioritizes your privacy. This app operates entirely on
-        your local WiFi network and does not collect, transmit, or store any personal data on external servers.</p>
+        <h2>1. Overview</h2>
+        <p class="section-intro">AirDisk is a local network file sharing application designed with your privacy as the
+            top priority. Unlike cloud-based services, AirDisk operates entirely on your local WiFi network without
+            collecting, transmitting, or storing any personal data on external servers.</p>
 
-    <h2>Data Collection</h2>
-    <p><strong>We do not collect any personal data.</strong> AirDisk:</p>
-    <ul>
-        <li>Does not require user accounts or registration</li>
-        <li>Does not collect usage analytics or telemetry</li>
-        <li>Does not track your activity</li>
-        <li>Does not access your location</li>
-        <li>Does not upload files to external servers</li>
-    </ul>
+        <div class="highlight-box">
+            <strong>Core Privacy Principle:</strong> Your files, your network, your control. Nothing leaves your local
+            WiFi network.
+        </div>
 
-    <h2>Local Network Operation</h2>
-    <p>AirDisk operates exclusively on your local WiFi network:</p>
-    <ul>
-        <li>All file transfers occur directly between devices on your local network</li>
-        <li>No data is sent to the internet or external servers</li>
-        <li>Files remain on your devices at all times</li>
-        <li>The app only accesses network permissions to enable local file sharing</li>
-    </ul>
+        <h2>2. Information We Do NOT Collect</h2>
+        <p class="section-intro">AirDisk is built on a zero-data-collection model. We firmly believe your data belongs
+            to you alone.</p>
 
-    <h2>Permissions</h2>
-    <p>AirDisk requires the following permissions:</p>
-    <ul>
-        <li><strong>Network Access:</strong> To communicate with devices on your local WiFi network</li>
-        <li><strong>File System Access:</strong> To read and write files that you choose to share</li>
-    </ul>
+        <p><strong>We absolutely do NOT:</strong></p>
+        <ul>
+            <li><strong>Collect personal information</strong> - No names, emails, phone numbers, or any identifying data
+            </li>
+            <li><strong>Require user accounts</strong> - No registration, login, or account creation needed</li>
+            <li><strong>Track usage analytics</strong> - No telemetry, crash reports, or usage statistics</li>
+            <li><strong>Monitor your activity</strong> - No tracking of files shared, websites visited, or actions taken
+            </li>
+            <li><strong>Access your location</strong> - No GPS, IP-based location, or geolocation tracking</li>
+            <li><strong>Upload files externally</strong> - Files never leave your local network</li>
+            <li><strong>Store data remotely</strong> - No cloud storage or external databases</li>
+            <li><strong>Use cookies or tracking pixels</strong> - No web tracking mechanisms</li>
+        </ul>
 
-    <h2>Third-Party Services</h2>
-    <p>AirDisk does not use any third-party analytics, advertising, or tracking services.</p>
+        <h2>3. How AirDisk Works (Local Network Only)</h2>
+        <p class="section-intro">AirDisk operates as a peer-to-peer file sharing system within your local WiFi network,
+            similar to how devices communicate on a home network.</p>
 
-    <h2>Data Security</h2>
-    <p>Since all data transfer happens locally on your network:</p>
-    <ul>
-        <li>Files never leave your local network</li>
-        <li>No cloud storage is involved</li>
-        <li>You have complete control over what is shared</li>
-    </ul>
-    <p><strong>Security Recommendation:</strong> For maximum security, ensure your WiFi network is password-protected.
-    </p>
+        <ul>
+            <li><strong>100% Local Operation:</strong> All file transfers occur directly between devices on your WiFi
+                network</li>
+            <li><strong>No Internet Required:</strong> The app functions completely offline; internet connectivity is
+                not necessary</li>
+            <li><strong>Peer-to-Peer Transfer:</strong> Files move directly from one device to another without
+                intermediary servers</li>
+            <li><strong>Zero External Communication:</strong> No data is sent to the internet, external servers, or
+                third parties</li>
+            <li><strong>Device-Only Storage:</strong> Files remain stored only on your devices; we never access or copy
+                them</li>
+        </ul>
 
-    <h2>Children's Privacy</h2>
-    <p>AirDisk does not collect any personal information from anyone, including children under 13.</p>
+        <h2>4. Permissions Explained</h2>
+        <p class="section-intro">AirDisk requires minimal permissions to function. Here's exactly what each permission
+            is used for:</p>
 
-    <h2>Changes to This Policy</h2>
-    <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated
-        "Last Updated" date.</p>
+        <ul>
+            <li>
+                <strong>Network Access:</strong> Essential for discovering and communicating with other AirDisk-enabled
+                devices on your local WiFi network. This permission does NOT allow internet access or external
+                communication.
+            </li>
+            <li>
+                <strong>File System Access:</strong> Only used to read and write files that you explicitly choose to
+                share through the app interface. The app cannot access files without your direct action (selecting,
+                dragging, or uploading).
+            </li>
+        </ul>
 
-    <h2>Contact</h2>
-    <p>If you have any questions about this privacy policy, please contact us through the Microsoft Store.</p>
+        <p><em>These are the ONLY permissions AirDisk requests. No additional permissions, hidden access, or background
+                services.</em></p>
 
-    <hr style="margin: 40px 0; border: none; border-top: 1px solid #eee;">
-    <p style="text-align: center; color: #7f8c8d; font-size: 0.9em;">
-        AirDisk - Ultra-fast local file sharing<br>
-        © 2024 Jaykumar
-    </p>
+        <h2>5. Third-Party Services</h2>
+        <p>AirDisk is completely standalone and does not integrate with any third-party services, including:</p>
+        <ul>
+            <li>No analytics platforms (Google Analytics, Mixpanel, etc.)</li>
+            <li>No advertising networks</li>
+            <li>No social media integrations</li>
+            <li>No cloud storage providers</li>
+            <li>No crash reporting services</li>
+        </ul>
+
+        <h2>6. Data Security & Best Practices</h2>
+        <p class="section-intro">Since AirDisk operates entirely on your local network, security depends on your network
+            configuration:</p>
+
+        <ul>
+            <li><strong>Network Security:</strong> Files are only accessible to devices connected to the same WiFi
+                network</li>
+            <li><strong>No Cloud Exposure:</strong> Because nothing is uploaded to the cloud, there's zero risk of cloud
+                breaches</li>
+            <li><strong>User Control:</strong> You decide what to share, when to share, and with whom</li>
+            <li><strong>Automatic Cleanup:</strong> Shared files remain only as long as the app is running; no
+                persistent external storage</li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Security Recommendation:</strong> For maximum security, always use a strong password for your WiFi
+            network and avoid using AirDisk on public or unsecured WiFi networks.
+        </div>
+
+        <h2>7. Children's Privacy (COPPA Compliance)</h2>
+        <p>AirDisk does not collect any personal information from anyone, including children under the age of 13 (or
+            applicable age in your jurisdiction). Since no data is collected, transmitted, or stored, there is no risk
+            of children's data being compromised.</p>
+
+        <h2>8. International Users (GDPR Compliance)</h2>
+        <p>For users in the European Union and other jurisdictions with data protection laws:</p>
+        <ul>
+            <li>AirDisk does not collect personal data, so GDPR data subject rights (access, deletion, portability) are
+                not applicable</li>
+            <li>No data transfers occur outside your local network</li>
+            <li>No cookies or tracking technologies are used</li>
+            <li>No profiling or automated decision-making takes place</li>
+        </ul>
+
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>We may update this privacy policy to reflect changes in the app or legal requirements. Any updates will be
+            posted on this page with a revised "Last Updated" date. Continued use of AirDisk after changes constitutes
+            acceptance of the updated policy.</p>
+
+        <p><strong>How You'll Be Notified:</strong> Major changes will be communicated through the Microsoft Store app
+            update notes.</p>
+
+        <h2>10. Contact Information</h2>
+        <p>If you have any questions, concerns, or requests regarding this privacy policy, you can:</p>
+        <ul>
+            <li>Contact us through the <strong>Microsoft Store</strong> support page</li>
+            <li>Leave feedback in the app review section</li>
+        </ul>
+
+        <p><strong>Developer:</strong> Jaykumar<br>
+            <strong>Application:</strong> AirDisk - Ultra-Fast Local File Sharing
+        </p>
+
+        <hr>
+
+        <footer>
+            <p>
+                <strong>AirDisk</strong> - Ultra-fast local file sharing<br>
+                Your privacy is our priority. Always.<br>
+                © 2026 Jaykumar. All rights reserved.
+            </p>
+        </footer>
+    </div>
 </body>
 
 </html>
